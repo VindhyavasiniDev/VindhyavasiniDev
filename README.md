@@ -12,7 +12,7 @@
 <a href="https://github.com/VindhyavasiniDev?tab=followers"><img src="https://img.shields.io/github/followers/VindhyavasiniDev?style=for-the-badge&logo=github&color=0969DA" alt="Followers"/></a>
 <a href="https://github.com/VindhyavasiniDev?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=2ea44f" alt="Public Repositories"/></a>
 
-**[About](#-about-me) · [Tech Stack](#-tech-stack) · [Featured Project](#-featured-project) · [Analytics](#-github-analytics) · [Coding Profiles](#-coding-profiles) · [Connect](#-lets-connect)**
+**[About](#-about-me) · [Tech Stack](#-tech-stack) · [Featured Project](#-featured-project) · [Analytics](#-github-analytics) · [Snake](#-contribution-snake) · [Coding Profiles](#-coding-profiles) · [Connect](#-lets-connect)**
 
 </div>
 
@@ -102,9 +102,17 @@
 
 </div>
 
-### 🗓️ Contribution Calendar
+## 🐍 Contribution Snake
 
-<img src="https://ghchart.rshah.org/409ba5/VindhyavasiniDev" width="100%" alt="GitHub Contribution Calendar"/>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VindhyavasiniDev/VindhyavasiniDev/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VindhyavasiniDev/VindhyavasiniDev/output/github-snake.svg"/>
+  <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/VindhyavasiniDev/VindhyavasiniDev/output/github-snake.svg" width="100%"/>
+</picture>
+
+</div>
 
 ## 🧩 Coding Profiles
 
