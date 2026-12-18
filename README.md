@@ -1,27 +1,21 @@
-<!-- ═════════════════════════  HEADER  ═════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:4169E1,100:00BFFF&height=200&section=header&text=Vindhyavasini&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%E2%80%A2%20C%2B%2B%20%26%20DSA%20%E2%80%A2%20Web%20Development&descSize=18&descAlignY=60" width="100%" alt="Header"/>
+<h1>✨ Hey, I'm Vindhyavasini!</h1>
+
+<b>💻 B.Tech CSE Student &nbsp;|&nbsp; C++ &amp; DSA &nbsp;|&nbsp; Web Development</b>
 
 <a href="https://github.com/VindhyavasiniDev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Problem+Solver+in+Progress+%F0%9F%A7%A0;Exploring+Web+Development+%F0%9F%8C%90;Building+Projects+with+Purpose+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9C%A8" alt="Typing SVG"/>
 </a>
 
-<br/>
-
 <a href="https://github.com/VindhyavasiniDev"><img src="https://komarev.com/ghpvc/?username=VindhyavasiniDev&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile Views"/></a>
 <a href="https://github.com/VindhyavasiniDev?tab=followers"><img src="https://img.shields.io/github/followers/VindhyavasiniDev?style=for-the-badge&logo=github&color=0969DA" alt="Followers"/></a>
 <a href="https://github.com/VindhyavasiniDev?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=2ea44f" alt="Public Repositories"/></a>
-
-<br/><br/>
 
 **[About](#-about-me) · [Tech Stack](#-tech-stack) · [Featured Project](#-featured-project) · [Analytics](#-github-analytics) · [Coding Profiles](#-coding-profiles) · [Connect](#-lets-connect)**
 
 </div>
 
-<br/>
-
-<!-- ═════════════════════════  ABOUT  ═════════════════════════ -->
 ## 👩‍💻 About Me
 
 <table>
@@ -44,7 +38,6 @@
 </tr>
 </table>
 
-<!-- ═════════════════════════  TECH STACK  ═════════════════════════ -->
 ## ⚡ Tech Stack
 
 *Technologies I'm learning and working with*
@@ -55,7 +48,6 @@
 
 </div>
 
-<!-- ═════════════════════════  FEATURED PROJECT  ═════════════════════════ -->
 ## 🚀 Featured Project
 
 <div align="center">
@@ -99,7 +91,6 @@
 </tr>
 </table>
 
-<!-- ═════════════════════════  ANALYTICS  ═════════════════════════ -->
 ## 📊 GitHub Analytics
 
 *My coding journey, contributions and progress*
@@ -115,7 +106,6 @@
 
 <img src="https://ghchart.rshah.org/409ba5/VindhyavasiniDev" width="100%" alt="GitHub Contribution Calendar"/>
 
-<!-- ═════════════════════════  CODING PROFILES  ═════════════════════════ -->
 ## 🧩 Coding Profiles
 
 <div align="center">
@@ -128,7 +118,6 @@
 
 </div>
 
-<!-- ═════════════════════════  CONNECT  ═════════════════════════ -->
 ## 💌 Let's Connect
 
 <div align="center">
@@ -136,8 +125,6 @@
 <a href="https://www.linkedin.com/in/vindhyavasini-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:vindhyavasinishukla2007@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://github.com/VindhyavasiniDev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
 
 💜 *"Dream. Code. Create. Repeat."*
 
