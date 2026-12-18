@@ -2,16 +2,9 @@
 
 ### 💻 B.Tech CSE Student | C++ & DSA | Web Development | Building Real-World Projects
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80)" alt="Typing SVG" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=VindhyavasiniDev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=VindhyavasiniDev\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />
-&#x20; \<img src="[https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars&style=for-the-badge&color=yellow](https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars\&style=for-the-badge\&color=yellow)" alt="GitHub Stars" />
-&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev&query=%24.public_repos&label=Public%20Repositories&color=blue](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev\&query=%24.public_repos\&label=Public%20Repositories\&color=blue)" alt="Public Repositories" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=VindhyavasiniDev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=VindhyavasiniDev\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />   \<img src="[https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars&style=for-the-badge&color=yellow](https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars\&style=for-the-badge\&color=yellow)" alt="GitHub Stars" />   \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev&query=%24.public_repos&label=Public%20Repositories&color=blue](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev\&query=%24.public_repos\&label=Public%20Repositories\&color=blue)" alt="Public Repositories" /> \</p>
 
 ---
 
@@ -66,11 +59,7 @@
 
 ### 🌍 AirQuant — Smart Air Quality Monitoring & Prediction System
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/VindhyavasiniDev/AirQuant](https://github.com/VindhyavasiniDev/AirQuant)">
-&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev&repo=AirQuant&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev\&repo=AirQuant\&theme=tokyonight\&hide_border=true)" alt="AirQuant Repository" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/VindhyavasiniDev/AirQuant](https://github.com/VindhyavasiniDev/AirQuant)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev&repo=AirQuant&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev\&repo=AirQuant\&theme=tokyonight\&hide_border=true)" alt="AirQuant Repository" />   \</a> \</p>
 
 A web-based air quality monitoring and prediction platform focused on making pollution data easier to understand.
 
@@ -90,34 +79,23 @@ A web-based air quality monitoring and prediction platform focused on making pol
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" />
-\</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
 
 ### 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=VindhyavasiniDev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VindhyavasiniDev\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Statistics" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=VindhyavasiniDev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VindhyavasiniDev\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Statistics" /> \</p>
 
 ### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" /> \</p>
 
 ### 🗓️ Contribution Calendar
 
-\<p align="center">
-&#x20; \<img src="[https://ghchart.rshah.org/409ba5/VindhyavasiniDev](https://ghchart.rshah.org/409ba5/VindhyavasiniDev)" alt="GitHub Contribution Calendar" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://ghchart.rshah.org/409ba5/VindhyavasiniDev](https://ghchart.rshah.org/409ba5/VindhyavasiniDev)" alt="GitHub Contribution Calendar" width="100%" /> \</p>
 
 ### 🏆 GitHub Achievements
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" alt="GitHub Profile Trophies" />
-\</p>
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" alt="GitHub Profile Trophies" /> \</p>
 
 ---
 
