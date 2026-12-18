@@ -1,41 +1,144 @@
-<h1 align="center">Hi 👋, I'm Vindhyavasini</h1>
-<h3 align="center">B.Tech CSE Student | C++ & DSA | Web Development | Building Real-World Projects 🚀</h3>
+# Hi 👋, I'm Vindhyavasini
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vindhyavasinidev&label=Profile%20views&color=0e75b6&style=flat" alt="vindhyavasinidev" /> </p>
+### 💻 B.Tech CSE Student | C++ & DSA | Web Development | Building Real-World Projects
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vindhyavasinidev" alt="vindhyavasinidev" /></a> </p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Passionate+about+Problem+Solving;Learning+Data+Structures+%26+Algorithms;Building+Real-World+Projects;Turning+Ideas+Into+Code+%F0%9F%9A%80)" alt="Typing SVG" />
+\</p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=VindhyavasiniDev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=VindhyavasiniDev\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/VindhyavasiniDev?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />
+&#x20; \<img src="[https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars&style=for-the-badge&color=yellow](https://img.shields.io/github/stars/VindhyavasiniDev?label=Stars\&style=for-the-badge\&color=yellow)" alt="GitHub Stars" />
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev&query=%24.public_repos&label=Public%20Repositories&color=blue](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FVindhyavasiniDev\&query=%24.public_repos\&label=Public%20Repositories\&color=blue)" alt="Public Repositories" />
+\</p>
 
-- 🔭 I’m currently working on [AirQuant](https://github.com/VindhyavasiniDev/AirQuant.git)
+---
 
-- 🌱 I’m currently learning **| HTML | CSS | JAVASCRIPT |REACT|**
+## 🚀 About Me
 
-- 👯 I’m looking to collaborate on [AirQuant](https://github.com/VindhyavasiniDev/AirQuant.git)
+- 🎓 B.Tech Computer Science & Engineering student.
+- 💻 Interested in Software Development and Problem Solving.
+- 🧠 Practicing Data Structures and Algorithms using **C++**.
+- 🌐 Exploring Full Stack Web Development.
+- 🔭 Currently working on [**AirQuant**](https://github.com/VindhyavasiniDev/AirQuant).
+- 🌱 Currently learning **React, JavaScript, DSA and Backend Development**.
+- 🤝 Interested in collaborating on meaningful software projects.
+- ⚡ My motto: **Learn. Build. Solve. Repeat.**
 
-- 🤝 I’m looking for help with [AirQuant](https://github.com/VindhyavasiniDev/AirQuant.git)
+---
 
-- 💬 Ask me about **| HTML | CSS | JAVASCRIPT |REACT|**
+## 🛠️ Tech Stack & Tools
 
-- 📫 How to reach me **vindhyavasinishukla2007@gmail.com**
+### Programming Languages
 
-- ⚡ Fun fact **NO FUN**
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,javascript](https://skillicons.dev/icons?i=cpp,python,javascript)" alt="Programming Languages" />
+\</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vindhyavasini-dev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vindhyavasini-dev/" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/vindhyavasini5" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/vindhyavasini5" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/vindhyavasinish2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/vindhyavasinish2" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/https://codeforces.com/profile/vindhyavasini" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="https://codeforces.com/profile/vindhyavasini" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/vindhyavasini1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/vindhyavasini1/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://www.geeksforgeeks.org/profile/vindhyavasini5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/profile/vindhyavasini5" height="30" width="40" /></a>
-</p>
+### Frontend Development
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" alt="Frontend Technologies" />
+\</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vindhyavasinidev&show_icons=true&locale=en&layout=compact" alt="vindhyavasinidev" /></p>
+### Backend Development
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vindhyavasinidev&show_icons=true&locale=en" alt="vindhyavasinidev" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,express](https://skillicons.dev/icons?i=fastapi,nodejs,express)" alt="Backend Technologies" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vindhyavasinidev&" alt="vindhyavasinidev" /></p>
+### Databases & Machine Learning
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sklearn](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sklearn)" alt="Database and ML Technologies" />
+\</p>
+
+### Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,aws,vscode](https://skillicons.dev/icons?i=git,github,aws,vscode)" alt="Tools and Platforms" />
+\</p>
+
+---
+
+## 🌟 Featured Projects
+
+### 🌍 AirQuant — Smart Air Quality Monitoring & Prediction System
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/VindhyavasiniDev/AirQuant](https://github.com/VindhyavasiniDev/AirQuant)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev&repo=AirQuant&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=VindhyavasiniDev\&repo=AirQuant\&theme=tokyonight\&hide_border=true)" alt="AirQuant Repository" />
+&#x20; \</a>
+\</p>
+
+A web-based air quality monitoring and prediction platform focused on making pollution data easier to understand.
+
+**Key Features**
+
+- Real-time air quality monitoring.
+- AQI and pollutant visualization.
+- Historical air quality analysis.
+- Machine learning-based short-term predictions.
+- Interactive dashboard and location-based monitoring.
+
+**Technology:** React, FastAPI, Python, MongoDB, Scikit-learn.
+
+🔗 [Explore AirQuant Repository](https://github.com/VindhyavasiniDev/AirQuant)
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=VindhyavasiniDev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=VindhyavasiniDev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" />
+\</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=VindhyavasiniDev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VindhyavasiniDev\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Statistics" />
+\</p>
+
+### 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=VindhyavasiniDev\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Contribution Activity Graph" />
+\</p>
+
+### 🗓️ Contribution Calendar
+
+\<p align="center">
+&#x20; \<img src="[https://ghchart.rshah.org/409ba5/VindhyavasiniDev](https://ghchart.rshah.org/409ba5/VindhyavasiniDev)" alt="GitHub Contribution Calendar" width="100%" />
+\</p>
+
+### 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=VindhyavasiniDev\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" alt="GitHub Profile Trophies" />
+\</p>
+
+---
+
+## 💻 Coding Profiles
+
+\<p align="center">   \<a href="[https://leetcode.com/u/vindhyavasini1/](https://leetcode.com/u/vindhyavasini1/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode" />   \</a>   \<a href="[https://www.codechef.com/users/vindhyavasini5](https://www.codechef.com/users/vindhyavasini5)">     \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef" />   \</a>   \<a href="[https://codeforces.com/profile/vindhyavasini](https://codeforces.com/profile/vindhyavasini)">     \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces" />   \</a>   \<a href="[https://www.hackerrank.com/profile/vindhyavasinish2](https://www.hackerrank.com/profile/vindhyavasinish2)">     \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank" />   \</a>   \<a href="[https://www.geeksforgeeks.org/profile/vindhyavasini5](https://www.geeksforgeeks.org/profile/vindhyavasini5)">     \<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" alt="GeeksforGeeks" />   \</a> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/vindhyavasini-dev/](https://www.linkedin.com/in/vindhyavasini-dev/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:vindhyavasinishukla2007\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://github.com/VindhyavasiniDev](https://github.com/VindhyavasiniDev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+
+\<p align="center">   💬 Feel free to connect, collaborate, or discuss technology and ideas! \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>✨ "Great things are built one line of code at a time." ✨\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:8957E5&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1F6FEB,100:8957E5\&height=100\&section=footer)" width="100%" alt="Footer" />
+\</p>
